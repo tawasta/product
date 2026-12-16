@@ -780,6 +780,7 @@ msgstr "Kokonaistulos"
 
 #. module: product_compliance_assessment
 #: model:ir.model.fields,help:product_compliance_assessment.field_product_compliance_assessment__result
+#: model:ir.model.fields,help:product_compliance_assessment.field_product_product__compliance_result
 msgid ""
 "No Procurement when a requirement is No Procurement, In Progress when a "
 "requirement is in progress or has no result, and Ready when every "
