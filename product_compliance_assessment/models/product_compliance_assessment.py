@@ -55,9 +55,9 @@ class ProductComplianceAssessment(models.Model):
         compute="_compute_result",
         # Stored, so that assessments and products can be filtered by it.
         store=True,
-        help="Rejected when a requirement is rejected, Requires Investigation "
-        "when a requirement requires investigation or has no result, and "
-        "Approved when every requirement is approved.",
+        help="No Procurement when a requirement is No Procurement, In Progress "
+        "when a requirement is in progress or has no result, and Ready when "
+        "every requirement is ready.",
     )
 
     _sql_constraints = [

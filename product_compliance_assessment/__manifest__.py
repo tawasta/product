@@ -22,7 +22,7 @@
     "name": "Product Compliance Assessment",
     "summary": "Mandatory compliance requirements per product category, "
     "assessed per product variant",
-    "version": "17.0.1.0.0",
+    "version": "17.0.1.1.0",
     "category": "Product",
     "website": "https://github.com/tawasta/product",
     "author": "Futural",

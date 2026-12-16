@@ -24,7 +24,7 @@ addon | version | maintainers | summary
 [product_class_and_subclass](product_class_and_subclass/) | 17.0.1.1.1 |  | Enable to set a class, subclass and secondary subclass to a product
 [product_code_version_control](product_code_version_control/) | 17.0.1.0.1 |  | Define and search version codes of products
 [product_competitor_alternative](product_competitor_alternative/) | 17.0.1.0.0 |  | New field for info about competitor's alternative product
-[product_compliance_assessment](product_compliance_assessment/) | 17.0.1.0.0 |  | Mandatory compliance requirements per product category, assessed per product variant
+[product_compliance_assessment](product_compliance_assessment/) | 17.0.1.1.0 |  | Mandatory compliance requirements per product category, assessed per product variant
 [product_compliant](product_compliant/) | 17.0.1.1.0 |  | Add fields for product compliance (REACH, RoHS, Work Safety etc)
 [product_default_type_product](product_default_type_product/) | 17.0.1.0.0 |  | Product default type: product
 [product_designer_commission](product_designer_commission/) | 17.0.1.0.0 |  | Adds designer and commission fields to products and partners.

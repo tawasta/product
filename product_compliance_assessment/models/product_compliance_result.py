@@ -2,9 +2,9 @@ from odoo import _, api, fields, models
 
 # In the order of precedence: one line decides the result of the assessment.
 COMPLIANCE_OUTCOMES = [
-    ("rejected", "Rejected"),
-    ("investigation", "Requires Investigation"),
-    ("approved", "Approved"),
+    ("rejected", "No Procurement"),
+    ("investigation", "In Progress"),
+    ("approved", "Ready"),
 ]
 
 
@@ -29,7 +29,7 @@ class ProductComplianceResult(models.Model):
     outcome = fields.Selection(
         selection=COMPLIANCE_OUTCOMES,
         required=True,
-        # Not approved by default: an option is approving only when so defined.
+        # Not ready by default: an option is ready only when so defined.
         default="investigation",
         help="How the option counts in the overall result of the assessment.",
     )

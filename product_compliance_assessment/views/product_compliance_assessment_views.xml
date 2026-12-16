@@ -110,17 +110,17 @@
                 <field name="partner_id" />
                 <field name="categ_id" />
                 <filter
-                    string="Approved"
+                    string="Ready"
                     name="result_approved"
                     domain="[('result', '=', 'approved')]"
                 />
                 <filter
-                    string="Rejected"
+                    string="No Procurement"
                     name="result_rejected"
                     domain="[('result', '=', 'rejected')]"
                 />
                 <filter
-                    string="Requires Investigation"
+                    string="In Progress"
                     name="result_investigation"
                     domain="[('result', '=', 'investigation')]"
                 />
