@@ -32,8 +32,8 @@ Configuration
   requirements to each product category.
 * Inventory > Configuration > Products > Compliance Result Options: define the options
   of the result list. Each option has a code, a description, when to choose it and
-  its outcome: Approved, Rejected or Requires Investigation. A new option requires
-  investigation until its outcome is set. The module creates no options: they are
+  its outcome: Ready, In Progress or No Procurement. A new option is In Progress
+  until its outcome is set. The module creates no options: they are
   defined in Odoo, as they change over time.
 * The scheduled action Compliance: Archive Expired Assessments runs once a day.
 * Requirement groups, requirements and result options are maintained by Inventory
@@ -53,9 +53,9 @@ Usage
   archived assessment ends the day before, or on its start date when it started the
   same day. Archiving an assessment, with Archive Assessment or from the action menu
   of the assessment, ends an open-ended validity on the same day.
-* The overall result of an assessment comes from the outcomes of its lines: Rejected
-  when a requirement is rejected, Requires Investigation when a requirement requires
-  investigation or has no result, and Approved when every requirement is approved.
+* The overall result of an assessment comes from the outcomes of its lines: No
+  Procurement when a requirement is No Procurement, In Progress when a requirement is
+  in progress or has no result, and Ready when every requirement is ready.
   It is shown on the assessment, in the assessment list and on the Compliance page of
   the product, and the assessments can be filtered and grouped by it. Changing the
   outcome of an option also changes the overall result of the assessments that use
@@ -74,8 +74,8 @@ Usage
   the warning tells that one or more of them need an assessment and lists those
   variants.
 * When the valid assessment is up to date, the warning tells when its overall result
-  is Rejected or Requires Investigation.
-* The Assessment Approved, Assessment Rejected and Assessment Requires Investigation
+  is In Progress or No Procurement.
+* The Assessment Ready, Assessment In Progress and Assessment No Procurement
   filters of the product and variant lists show the products by the overall result
   of their valid assessment; a product with variants by the least favourable one.
 * The Compliance Assessment Required filter of the product and variant lists shows

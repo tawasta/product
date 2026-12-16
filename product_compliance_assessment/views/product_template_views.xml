@@ -31,7 +31,7 @@
                     role="alert"
                     invisible="product_variant_count &lt;= 1 or compliance_status or compliance_result not in ('rejected', 'investigation')"
                 >
-                    The compliance assessment of one or more variants of this product is rejected or requires investigation.
+                    The compliance assessment of one or more variants of this product is in progress or has no procurement.
                     <button
                         name="action_open_variant_compliance"
                         type="object"
@@ -45,7 +45,7 @@
                     role="alert"
                     invisible="product_variant_count &gt; 1 or compliance_status or compliance_result != 'rejected'"
                 >
-                    The compliance assessment of this product is rejected.
+                    The result of the compliance assessment of this product is No Procurement.
                     <button
                         name="action_open_compliance_assessment"
                         type="object"
@@ -58,7 +58,7 @@
                     role="alert"
                     invisible="product_variant_count &gt; 1 or compliance_status or compliance_result != 'investigation'"
                 >
-                    The compliance assessment of this product requires investigation.
+                    The compliance assessment of this product is in progress.
                     <button
                         name="action_open_compliance_assessment"
                         type="object"
@@ -133,17 +133,17 @@
                 />
                 <separator />
                 <filter
-                    string="Assessment Approved"
+                    string="Assessment Ready"
                     name="compliance_result_approved"
                     domain="[('compliance_result', '=', 'approved'), ('compliance_status', '=', False)]"
                 />
                 <filter
-                    string="Assessment Rejected"
+                    string="Assessment No Procurement"
                     name="compliance_result_rejected"
                     domain="[('compliance_result', '=', 'rejected'), ('compliance_status', '=', False)]"
                 />
                 <filter
-                    string="Assessment Requires Investigation"
+                    string="Assessment In Progress"
                     name="compliance_result_investigation"
                     domain="[('compliance_result', '=', 'investigation'), ('compliance_status', '=', False)]"
                 />

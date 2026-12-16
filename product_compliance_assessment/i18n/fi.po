@@ -697,8 +697,8 @@ msgstr "esim. 04"
 
 #. module: product_compliance_assessment
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_compliance_result_view_form
-msgid "e.g. Compliant (Approved)"
-msgstr "esim. Vaatimustenmukainen (Hyväksytty)"
+msgid "e.g. Compliant (Ready)"
+msgstr "esim. Vaatimustenmukainen (Valmis)"
 
 #. module: product_compliance_assessment
 #: model:ir.model.constraint,message:product_compliance_assessment.constraint_product_compliance_result_code_uniq
@@ -751,8 +751,8 @@ msgstr "Miten vaihtoehto vaikuttaa arvioinnin kokonaistulokseen."
 #: model:ir.model.fields.selection,name:product_compliance_assessment.selection__product_product__compliance_result__approved
 #: model:ir.model.fields.selection,name:product_compliance_assessment.selection__product_template__compliance_result__approved
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_compliance_assessment_view_search
-msgid "Approved"
-msgstr "Hyväksytty"
+msgid "Ready"
+msgstr "Valmis"
 
 #. module: product_compliance_assessment
 #: model:ir.model.fields.selection,name:product_compliance_assessment.selection__product_compliance_result__outcome__rejected
@@ -760,8 +760,8 @@ msgstr "Hyväksytty"
 #: model:ir.model.fields.selection,name:product_compliance_assessment.selection__product_product__compliance_result__rejected
 #: model:ir.model.fields.selection,name:product_compliance_assessment.selection__product_template__compliance_result__rejected
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_compliance_assessment_view_search
-msgid "Rejected"
-msgstr "Hylätty"
+msgid "No Procurement"
+msgstr "Ei hankintaa"
 
 #. module: product_compliance_assessment
 #: model:ir.model.fields.selection,name:product_compliance_assessment.selection__product_compliance_result__outcome__investigation
@@ -769,8 +769,8 @@ msgstr "Hylätty"
 #: model:ir.model.fields.selection,name:product_compliance_assessment.selection__product_product__compliance_result__investigation
 #: model:ir.model.fields.selection,name:product_compliance_assessment.selection__product_template__compliance_result__investigation
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_compliance_assessment_view_search
-msgid "Requires Investigation"
-msgstr "Vaatii selvitystä"
+msgid "In Progress"
+msgstr "Kesken"
 
 #. module: product_compliance_assessment
 #: model:ir.model.fields,field_description:product_compliance_assessment.field_product_compliance_assessment__result
@@ -780,14 +780,15 @@ msgstr "Kokonaistulos"
 
 #. module: product_compliance_assessment
 #: model:ir.model.fields,help:product_compliance_assessment.field_product_compliance_assessment__result
+#: model:ir.model.fields,help:product_compliance_assessment.field_product_product__compliance_result
 msgid ""
-"Rejected when a requirement is rejected, Requires Investigation when a "
-"requirement requires investigation or has no result, and Approved when every "
-"requirement is approved."
+"No Procurement when a requirement is No Procurement, In Progress when a "
+"requirement is in progress or has no result, and Ready when every "
+"requirement is ready."
 msgstr ""
-"Hylätty, jos jokin vaatimus on hylätty. Vaatii selvitystä, jos jokin "
-"vaatimus vaatii selvitystä tai siltä puuttuu tulos. Hyväksytty, kun kaikki "
-"vaatimukset on hyväksytty."
+"Ei hankintaa, jos jonkin vaatimuksen tulos on Ei hankintaa. Kesken, jos "
+"jokin vaatimus on kesken tai siltä puuttuu tulos. Valmis, kun kaikki "
+"vaatimukset ovat valmiita."
 
 #. module: product_compliance_assessment
 #: model:ir.model.fields,field_description:product_compliance_assessment.field_product_product__compliance_result
@@ -812,23 +813,23 @@ msgstr "Arvioinnin tuloksella ei voi hakea tällä ehdolla."
 #. module: product_compliance_assessment
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_product_view_form
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_template_view_form
-msgid "The compliance assessment of this product is rejected."
-msgstr "Tuotteen vaatimustenmukaisuusarvioinnin tulos on hylätty."
+msgid "The result of the compliance assessment of this product is No Procurement."
+msgstr "Tuotteen vaatimustenmukaisuusarvioinnin tulos on Ei hankintaa."
 
 #. module: product_compliance_assessment
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_product_view_form
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_template_view_form
-msgid "The compliance assessment of this product requires investigation."
-msgstr "Tuotteen vaatimustenmukaisuusarviointi vaatii selvitystä."
+msgid "The compliance assessment of this product is in progress."
+msgstr "Tuotteen vaatimustenmukaisuusarviointi on kesken."
 
 #. module: product_compliance_assessment
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_template_view_form
 msgid ""
-"The compliance assessment of one or more variants of this product is "
-"rejected or requires investigation."
+"The compliance assessment of one or more variants of this product is in "
+"progress or has no procurement."
 msgstr ""
 "Yhden tai useamman tuotteen variantin vaatimustenmukaisuusarviointi on "
-"hylätty tai vaatii selvitystä."
+"kesken tai sen tulos on Ei hankintaa."
 
 #. module: product_compliance_assessment
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_template_view_form
@@ -837,18 +838,18 @@ msgstr "Näytä variantit"
 
 #. module: product_compliance_assessment
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_template_view_search
-msgid "Assessment Approved"
-msgstr "Arviointi hyväksytty"
+msgid "Assessment Ready"
+msgstr "Arviointi valmis"
 
 #. module: product_compliance_assessment
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_template_view_search
-msgid "Assessment Rejected"
-msgstr "Arviointi hylätty"
+msgid "Assessment No Procurement"
+msgstr "Ei hankintaa"
 
 #. module: product_compliance_assessment
 #: model_terms:ir.ui.view,arch_db:product_compliance_assessment.product_template_view_search
-msgid "Assessment Requires Investigation"
-msgstr "Arviointi vaatii selvitystä"
+msgid "Assessment In Progress"
+msgstr "Arviointi kesken"
 
 #. module: product_compliance_assessment
 #: model:ir.actions.server,name:product_compliance_assessment.ir_cron_archive_expired_assessments_ir_actions_server

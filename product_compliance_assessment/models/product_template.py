@@ -101,7 +101,7 @@ class ProductTemplate(models.Model):
             # From the warning: show the variants that need an assessment.
             action["context"]["search_default_compliance_assessment_required"] = 1
         if self.env.context.get("compliance_result_only"):
-            # From the warning: show the variants rejected or to investigate.
+            # From the warning: show the variants with no procurement or in progress.
             action["context"].update(
                 {
                     "search_default_compliance_result_rejected": 1,
