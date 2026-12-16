@@ -17,11 +17,9 @@ class ProductTemplate(models.Model):
     )
     compliance_result = fields.Selection(
         selection=COMPLIANCE_OUTCOMES,
-        string="Compliance Result",
         compute="_compute_compliance_result",
         search="_search_compliance_result",
-        help="The least favourable result of the valid assessments of the "
-        "variants.",
+        help="The least favourable result of the valid assessments of the " "variants.",
     )
 
     @api.depends("product_variant_ids.compliance_result")

@@ -2,9 +2,9 @@
    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
    :alt: License: AGPL-3
 
-==================
-Product Compliance
-==================
+=============================
+Product Compliance Assessment
+=============================
 
 * Compliance requirements, for example section 3.1.7 of a standard, are defined once
   with a code, a requirement group and three guidance texts: what the requirement is

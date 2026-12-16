@@ -17,7 +17,11 @@
                     decoration-warning="result == 'investigation'"
                     decoration-danger="result == 'rejected'"
                 />
-                <field name="company_id" groups="base.group_multi_company" optional="hide" />
+                <field
+                    name="company_id"
+                    groups="base.group_multi_company"
+                    optional="hide"
+                />
                 <field name="active" string="Valid" readonly="1" />
             </tree>
         </field>
@@ -60,7 +64,10 @@
                                 decoration-warning="result == 'investigation'"
                                 decoration-danger="result == 'rejected'"
                             />
-                            <field name="company_id" groups="base.group_multi_company" />
+                            <field
+                                name="company_id"
+                                groups="base.group_multi_company"
+                            />
                             <!-- The company domain of the supplier needs it for every user. -->
                             <field name="company_id" invisible="1" />
                             <field name="active" invisible="1" />
@@ -150,7 +157,8 @@
         <field name="view_mode">tree,form</field>
         <field name="help" type="html">
             <p class="o_view_nocontent_empty_folder">No compliance assessments yet</p>
-            <p>Open a product variant and create an assessment on its Compliance page.</p>
+            <p
+            >Open a product variant and create an assessment on its Compliance page.</p>
         </field>
     </record>
 </odoo>

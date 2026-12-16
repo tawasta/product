@@ -72,7 +72,7 @@ class ProductComplianceAssessmentLine(models.Model):
             "views": [
                 (
                     self.env.ref(
-                        "product_compliance."
+                        "product_compliance_assessment."
                         "product_compliance_requirement_view_form_guidance"
                     ).id,
                     "form",

@@ -26,7 +26,10 @@
                     <div class="oe_title">
                         <label for="name" />
                         <h1>
-                            <field name="name" placeholder="e.g. Hazardous substances" />
+                            <field
+                                name="name"
+                                placeholder="e.g. Hazardous substances"
+                            />
                         </h1>
                     </div>
                     <field name="active" invisible="1" />
@@ -56,13 +59,19 @@
         </field>
     </record>
 
-    <record id="product_compliance_requirement_group_action" model="ir.actions.act_window">
+    <record
+        id="product_compliance_requirement_group_action"
+        model="ir.actions.act_window"
+    >
         <field name="name">Requirement Groups</field>
         <field name="res_model">product.compliance.requirement.group</field>
         <field name="view_mode">tree,form</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">Create the first requirement group</p>
-            <p>Group the compliance requirements into entities, for example hazardous substances or supply chain and deforestation.</p>
+            <p
+                class="o_view_nocontent_smiling_face"
+            >Create the first requirement group</p>
+            <p
+            >Group the compliance requirements into entities, for example hazardous substances or supply chain and deforestation.</p>
         </field>
     </record>
 </odoo>

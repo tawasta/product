@@ -35,7 +35,10 @@
                     <group>
                         <group>
                             <field name="code" placeholder="e.g. 3.1.7" />
-                            <field name="group_id" placeholder="e.g. Hazardous substances" />
+                            <field
+                                name="group_id"
+                                placeholder="e.g. Hazardous substances"
+                            />
                         </group>
                         <group>
                             <field name="categ_ids" widget="many2many_tags" />
@@ -93,7 +96,10 @@
         <field name="model">product.compliance.requirement</field>
         <field name="arch" type="xml">
             <search>
-                <field name="name" filter_domain="['|', ('code', 'ilike', self), ('name', 'ilike', self)]" />
+                <field
+                    name="name"
+                    filter_domain="['|', ('code', 'ilike', self), ('name', 'ilike', self)]"
+                />
                 <field name="group_id" />
                 <field name="categ_ids" />
                 <separator />
@@ -118,8 +124,11 @@
         <field name="res_model">product.compliance.requirement</field>
         <field name="view_mode">tree,form</field>
         <field name="help" type="html">
-            <p class="o_view_nocontent_smiling_face">Create the first compliance requirement</p>
-            <p>Define a requirement once, for example section 3.1.7 of a standard, and add it to the product categories in which it is mandatory.</p>
+            <p
+                class="o_view_nocontent_smiling_face"
+            >Create the first compliance requirement</p>
+            <p
+            >Define a requirement once, for example section 3.1.7 of a standard, and add it to the product categories in which it is mandatory.</p>
         </field>
     </record>
 </odoo>

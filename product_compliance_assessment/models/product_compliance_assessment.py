@@ -183,7 +183,8 @@ class ProductComplianceAssessment(models.Model):
         ).items():
             to_close.write({"date_end": end})
 
-    def copy(self, default=None):
+    # Duplicating is refused on purpose, so super() is never called.
+    def copy(self, default=None):  # pylint: disable=method-required-super
         raise UserError(
             _(
                 "A compliance assessment cannot be duplicated, as its lines come "

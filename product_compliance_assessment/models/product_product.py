@@ -19,7 +19,6 @@ class ProductProduct(models.Model):
         string="Compliance Assessments",
     )
     compliance_assessment_count = fields.Integer(
-        string="Compliance Assessment Count",
         compute="_compute_compliance_assessment_count",
     )
     current_compliance_assessment_id = fields.Many2one(
@@ -203,7 +202,7 @@ class ProductProduct(models.Model):
     def action_open_compliance_assessment_history(self):
         self.ensure_one()
         action = self.env["ir.actions.act_window"]._for_xml_id(
-            "product_compliance.product_compliance_assessment_action"
+            "product_compliance_assessment.product_compliance_assessment_action"
         )
         action.update(
             {

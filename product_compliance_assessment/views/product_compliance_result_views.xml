@@ -36,7 +36,10 @@
                     <div class="oe_title">
                         <label for="name" />
                         <h1>
-                            <field name="name" placeholder="e.g. Compliant (Approved)" />
+                            <field
+                                name="name"
+                                placeholder="e.g. Compliant (Approved)"
+                            />
                         </h1>
                     </div>
                     <group>
@@ -62,7 +65,10 @@
         <field name="model">product.compliance.result</field>
         <field name="arch" type="xml">
             <search>
-                <field name="name" filter_domain="['|', ('code', 'ilike', self), ('name', 'ilike', self)]" />
+                <field
+                    name="name"
+                    filter_domain="['|', ('code', 'ilike', self), ('name', 'ilike', self)]"
+                />
                 <filter
                     string="Archived"
                     name="inactive"
@@ -78,7 +84,8 @@
         <field name="view_mode">tree,form</field>
         <field name="help" type="html">
             <p class="o_view_nocontent_smiling_face">Create the first result option</p>
-            <p>The options are shown in the result list of each requirement on the assessment.</p>
+            <p
+            >The options are shown in the result list of each requirement on the assessment.</p>
         </field>
     </record>
 </odoo>

@@ -88,7 +88,10 @@
             <notebook position="inside">
                 <page string="Compliance" name="compliance">
                     <field name="current_compliance_assessment_id" invisible="1" />
-                    <field name="current_compliance_assessment_outdated" invisible="1" />
+                    <field
+                        name="current_compliance_assessment_outdated"
+                        invisible="1"
+                    />
                     <field name="current_compliance_assessment_expired" invisible="1" />
                     <field name="category_compliance_requirement_ids" invisible="1" />
                     <field name="compliance_assessment_count" invisible="1" />
