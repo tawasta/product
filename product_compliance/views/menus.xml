@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <menuitem
+        id="product_compliance_assessment_menu"
+        action="product_compliance_assessment_action"
+        parent="stock.menu_warehouse_report"
+        sequence="210"
+    />
+
+    <menuitem
+        id="product_compliance_requirement_menu"
+        action="product_compliance_requirement_action"
+        parent="stock.menu_product_in_config_stock"
+        sequence="10"
+    />
+
+    <menuitem
+        id="product_compliance_requirement_group_menu"
+        action="product_compliance_requirement_group_action"
+        parent="stock.menu_product_in_config_stock"
+        sequence="12"
+    />
+
+    <menuitem
+        id="product_compliance_result_menu"
+        action="product_compliance_result_action"
+        parent="stock.menu_product_in_config_stock"
+        sequence="11"
+    />
+</odoo>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_compliance_requirement_group_view_tree" model="ir.ui.view">
+        <field name="name">product.compliance.requirement.group.tree</field>
+        <field name="model">product.compliance.requirement.group</field>
+        <field name="arch" type="xml">
+            <tree editable="bottom">
+                <field name="sequence" widget="handle" />
+                <field name="name" />
+            </tree>
+        </field>
+    </record>
+
+    <record id="product_compliance_requirement_group_view_form" model="ir.ui.view">
+        <field name="name">product.compliance.requirement.group.form</field>
+        <field name="model">product.compliance.requirement.group</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget
+                        name="web_ribbon"
+                        title="Archived"
+                        bg_color="text-bg-danger"
+                        invisible="active"
+                    />
+                    <div class="oe_title">
+                        <label for="name" />
+                        <h1>
+                            <field name="name" placeholder="e.g. Hazardous substances" />
+                        </h1>
+                    </div>
+                    <field name="active" invisible="1" />
+                    <field name="requirement_ids" readonly="1">
+                        <tree>
+                            <field name="code" />
+                            <field name="name" />
+                        </tree>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="product_compliance_requirement_group_view_search" model="ir.ui.view">
+        <field name="name">product.compliance.requirement.group.search</field>
+        <field name="model">product.compliance.requirement.group</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+                <filter
+                    string="Archived"
+                    name="inactive"
+                    domain="[('active', '=', False)]"
+                />
+            </search>
+        </field>
+    </record>
+
+    <record id="product_compliance_requirement_group_action" model="ir.actions.act_window">
+        <field name="name">Requirement Groups</field>
+        <field name="res_model">product.compliance.requirement.group</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create the first requirement group</p>
+            <p>Group the compliance requirements into entities, for example hazardous substances or supply chain and deforestation.</p>
+        </field>
+    </record>
+</odoo>
