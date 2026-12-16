@@ -1,0 +1,138 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* product_materials_ppwr
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 12:00+0000\n"
+"PO-Revision-Date: 2026-12-16 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: product_materials_ppwr
+#. odoo-python
+#: code:addons/product_materials_ppwr/models/product_material_composition.py:0
+#, python-format
+msgid "A packaging material requires a PPWR category."
+msgstr "Pakkausmateriaalilla on oltava PPWR-kategoria."
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__active
+msgid "Active"
+msgstr "Aktiivinen"
+
+#. module: product_materials_ppwr
+#: model_terms:ir.ui.view,arch_db:product_materials_ppwr.product_material_ppwr_category_view_search
+msgid "Actively in Use"
+msgstr "Aktiivisessa käytössä"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields.selection,name:product_materials_ppwr.selection__product_material_ppwr_category__usage_level__primary
+msgid "Actively in Use (Primary)"
+msgstr "Aktiivisessa käytössä (ensisijainen)"
+
+#. module: product_materials_ppwr
+#: model_terms:ir.ui.view,arch_db:product_materials_ppwr.product_material_ppwr_category_view_form
+#: model_terms:ir.ui.view,arch_db:product_materials_ppwr.product_material_ppwr_category_view_search
+msgid "Archived"
+msgstr "Arkistoitu"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields.selection,name:product_materials_ppwr.selection__product_material_ppwr_category__usage_level__reference
+msgid "Available in Reference Table"
+msgstr "Taustataulukossa valmiina"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_composition__component_layer
+msgid "Component Layer"
+msgstr "Osatekijäkerros"
+
+#. module: product_materials_ppwr
+#: model_terms:ir.actions.act_window,help:product_materials_ppwr.product_material_ppwr_category_action
+msgid "Create a PPWR category"
+msgstr "Luo PPWR-kategoria"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__create_uid
+msgid "Created by"
+msgstr "Luonut"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__create_date
+msgid "Created on"
+msgstr "Luotu"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__description
+msgid "Description"
+msgstr "Kuvaus"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__display_name
+msgid "Display Name"
+msgstr "Näyttönimi"
+
+#. module: product_materials_ppwr
+#: model_terms:ir.ui.view,arch_db:product_materials_ppwr.product_material_ppwr_category_view_search
+msgid "Group By"
+msgstr "Ryhmittely"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__id
+msgid "ID"
+msgstr "ID"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__write_uid
+msgid "Last Updated by"
+msgstr "Viimeksi päivittänyt"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__write_date
+msgid "Last Updated on"
+msgstr "Viimeksi päivitetty"
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,help:product_materials_ppwr.field_product_material_composition__ppwr_category_id
+msgid "Mandatory for packaging materials."
+msgstr "Pakollinen pakkausmateriaaleille."
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__name
+msgid "Name"
+msgstr "Nimi"
+
+#. module: product_materials_ppwr
+#: model:ir.actions.act_window,name:product_materials_ppwr.product_material_ppwr_category_action
+#: model:ir.ui.menu,name:product_materials_ppwr.product_material_ppwr_category_menu
+msgid "PPWR Categories"
+msgstr "PPWR-kategoriat"
+
+#. module: product_materials_ppwr
+#: model:ir.model,name:product_materials_ppwr.model_product_material_ppwr_category
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_composition__ppwr_category_id
+#: model_terms:ir.ui.view,arch_db:product_materials_ppwr.view_product_material_composition_search
+msgid "PPWR Category"
+msgstr "PPWR-kategoria"
+
+#. module: product_materials_ppwr
+#: model:ir.model,name:product_materials_ppwr.model_product_material_composition
+msgid "Product Material Composition"
+msgstr "Tuotteen materiaalikoostumus"
+
+#. module: product_materials_ppwr
+#: model_terms:ir.actions.act_window,help:product_materials_ppwr.product_material_ppwr_category_action
+msgid "The PPWR category is chosen on each packaging material."
+msgstr "PPWR-kategoria valitaan jokaiselle pakkausmateriaalille."
+
+#. module: product_materials_ppwr
+#: model:ir.model.fields,field_description:product_materials_ppwr.field_product_material_ppwr_category__usage_level
+#: model_terms:ir.ui.view,arch_db:product_materials_ppwr.product_material_ppwr_category_view_search
+msgid "Usage Level in Odoo"
+msgstr "Käyttötaso Odoossa"
