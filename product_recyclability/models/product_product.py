@@ -9,14 +9,6 @@ RECYCLABILITY_CLASSES = [
 ]
 # Stored as shown, so that the class always matches the percentage on the form.
 RECYCLABILITY_PERCENTAGE_DIGITS = (5, 2)
-RECYCLABILITY_PERCENTAGE_HELP = (
-    "The recyclability of the product in percent, from 0 to 100. Empty when not "
-    "entered."
-)
-RECYCLABILITY_CLASS_HELP = (
-    "Recyclability class from the recyclability percentage: A at least 95 %, B at "
-    "least 80 % and C at least 70 %. Mandatory from 2030."
-)
 
 
 def get_recyclability_class(percentage):
@@ -37,14 +29,16 @@ class ProductProduct(models.Model):
     recyclability_percentage = fields.Float(
         string="Recyclability %",
         digits=RECYCLABILITY_PERCENTAGE_DIGITS,
-        help=RECYCLABILITY_PERCENTAGE_HELP,
+        help="The recyclability of the product in percent, from 0 to 100. "
+        "Empty when not entered.",
     )
     # Stored to filter and group the products by their class.
     recyclability_class = fields.Selection(
         selection=RECYCLABILITY_CLASSES,
         compute="_compute_recyclability_class",
         store=True,
-        help=RECYCLABILITY_CLASS_HELP,
+        help="Recyclability class from the recyclability percentage: A at least "
+        "95 %, B at least 80 % and C at least 70 %. Mandatory from 2030.",
     )
 
     @api.depends("recyclability_percentage")
