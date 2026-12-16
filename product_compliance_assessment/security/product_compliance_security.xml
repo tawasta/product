@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_compliance_assessment_rule_company" model="ir.rule">
+        <field name="name">Compliance assessment: multi-company</field>
+        <field name="model_id" ref="model_product_compliance_assessment" />
+        <field
+            name="domain_force"
+        >['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="product_compliance_assessment_line_rule_company" model="ir.rule">
+        <field name="name">Compliance assessment line: multi-company</field>
+        <field name="model_id" ref="model_product_compliance_assessment_line" />
+        <field
+            name="domain_force"
+        >['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>
