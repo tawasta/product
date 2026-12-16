@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_compliance_result_view_tree" model="ir.ui.view">
+        <field name="name">product.compliance.result.tree</field>
+        <field name="model">product.compliance.result</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="sequence" widget="handle" />
+                <field name="code" />
+                <field name="name" />
+                <field
+                    name="outcome"
+                    widget="badge"
+                    decoration-success="outcome == 'approved'"
+                    decoration-warning="outcome == 'investigation'"
+                    decoration-danger="outcome == 'rejected'"
+                />
+                <field name="description" />
+                <field name="usage" />
+            </tree>
+        </field>
+    </record>
+
+    <record id="product_compliance_result_view_form" model="ir.ui.view">
+        <field name="name">product.compliance.result.form</field>
+        <field name="model">product.compliance.result</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget
+                        name="web_ribbon"
+                        title="Archived"
+                        bg_color="text-bg-danger"
+                        invisible="active"
+                    />
+                    <div class="oe_title">
+                        <label for="name" />
+                        <h1>
+                            <field
+                                name="name"
+                                placeholder="e.g. Compliant (Approved)"
+                            />
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="code" placeholder="e.g. 04" />
+                            <field name="active" invisible="1" />
+                        </group>
+                        <group>
+                            <field name="outcome" widget="radio" />
+                        </group>
+                    </group>
+                    <group>
+                        <field name="description" />
+                        <field name="usage" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="product_compliance_result_view_search" model="ir.ui.view">
+        <field name="name">product.compliance.result.search</field>
+        <field name="model">product.compliance.result</field>
+        <field name="arch" type="xml">
+            <search>
+                <field
+                    name="name"
+                    filter_domain="['|', ('code', 'ilike', self), ('name', 'ilike', self)]"
+                />
+                <filter
+                    string="Archived"
+                    name="inactive"
+                    domain="[('active', '=', False)]"
+                />
+            </search>
+        </field>
+    </record>
+
+    <record id="product_compliance_result_action" model="ir.actions.act_window">
+        <field name="name">Compliance Result Options</field>
+        <field name="res_model">product.compliance.result</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create the first result option</p>
+            <p
+            >The options are shown in the result list of each requirement on the assessment.</p>
+        </field>
+    </record>
+</odoo>

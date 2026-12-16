@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_template_view_form" model="ir.ui.view">
+        <field name="name">product.template.form.compliance</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view" />
+        <field name="arch" type="xml">
+            <!-- Above the sheet, so that it is seen whichever page is open. -->
+            <sheet position="before">
+                <field name="compliance_status" invisible="1" />
+                <!-- The status is the most urgent one of the variants: with
+                     several variants, the warning does not name the status. -->
+                <div
+                    class="alert alert-warning mb-0"
+                    role="alert"
+                    invisible="product_variant_count &lt;= 1 or not compliance_status"
+                >
+                    One or more variants of this product need a compliance assessment.
+                    <button
+                        name="action_open_variant_compliance"
+                        type="object"
+                        string="Show Variants to Assess"
+                        class="btn btn-link p-0 align-baseline"
+                        context="{'compliance_required_only': True}"
+                    />
+                </div>
+                <!-- The results are shown when no variant needs a new assessment. -->
+                <field name="compliance_result" invisible="1" />
+                <div
+                    class="alert alert-warning mb-0"
+                    role="alert"
+                    invisible="product_variant_count &lt;= 1 or compliance_status or compliance_result not in ('rejected', 'investigation')"
+                >
+                    The compliance assessment of one or more variants of this product is rejected or requires investigation.
+                    <button
+                        name="action_open_variant_compliance"
+                        type="object"
+                        string="Show Variants"
+                        class="btn btn-link p-0 align-baseline"
+                        context="{'compliance_result_only': True}"
+                    />
+                </div>
+                <div
+                    class="alert alert-danger mb-0"
+                    role="alert"
+                    invisible="product_variant_count &gt; 1 or compliance_status or compliance_result != 'rejected'"
+                >
+                    The compliance assessment of this product is rejected.
+                    <button
+                        name="action_open_compliance_assessment"
+                        type="object"
+                        string="Open Assessment"
+                        class="btn btn-link p-0 align-baseline"
+                    />
+                </div>
+                <div
+                    class="alert alert-warning mb-0"
+                    role="alert"
+                    invisible="product_variant_count &gt; 1 or compliance_status or compliance_result != 'investigation'"
+                >
+                    The compliance assessment of this product requires investigation.
+                    <button
+                        name="action_open_compliance_assessment"
+                        type="object"
+                        string="Open Assessment"
+                        class="btn btn-link p-0 align-baseline"
+                    />
+                </div>
+                <div
+                    class="alert alert-warning mb-0"
+                    role="alert"
+                    invisible="product_variant_count &gt; 1 or compliance_status != 'missing'"
+                >
+                    This product has no compliance assessment, although its product category has mandatory requirements.
+                    <button
+                        name="action_open_variant_compliance"
+                        type="object"
+                        string="Open Compliance"
+                        class="btn btn-link p-0 align-baseline"
+                    />
+                </div>
+                <div
+                    class="alert alert-warning mb-0"
+                    role="alert"
+                    invisible="product_variant_count &gt; 1 or compliance_status != 'outdated'"
+                >
+                    The compliance assessment of this product is outdated, as its product category or the mandatory requirements have changed.
+                    <button
+                        name="action_open_variant_compliance"
+                        type="object"
+                        string="Open Compliance"
+                        class="btn btn-link p-0 align-baseline"
+                    />
+                </div>
+                <div
+                    class="alert alert-warning mb-0"
+                    role="alert"
+                    invisible="product_variant_count &gt; 1 or compliance_status != 'expired'"
+                >
+                    The validity of the compliance assessment of this product has ended.
+                    <button
+                        name="action_open_variant_compliance"
+                        type="object"
+                        string="Open Compliance"
+                        class="btn btn-link p-0 align-baseline"
+                    />
+                </div>
+            </sheet>
+            <div name="button_box" position="inside">
+                <button
+                    name="action_open_variant_compliance"
+                    type="object"
+                    class="oe_stat_button"
+                    icon="fa-check-square-o"
+                    string="Compliance"
+                    invisible="not product_variant_count"
+                />
+            </div>
+        </field>
+    </record>
+
+    <!-- The variant search inherits this view, so the filter is in both. -->
+    <record id="product_template_view_search" model="ir.ui.view">
+        <field name="name">product.template.search.compliance</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_search_view" />
+        <field name="arch" type="xml">
+            <filter name="inactive" position="before">
+                <filter
+                    string="Compliance Assessment Required"
+                    name="compliance_assessment_required"
+                    domain="[('compliance_status', '!=', False)]"
+                />
+                <separator />
+                <filter
+                    string="Assessment Approved"
+                    name="compliance_result_approved"
+                    domain="[('compliance_result', '=', 'approved'), ('compliance_status', '=', False)]"
+                />
+                <filter
+                    string="Assessment Rejected"
+                    name="compliance_result_rejected"
+                    domain="[('compliance_result', '=', 'rejected'), ('compliance_status', '=', False)]"
+                />
+                <filter
+                    string="Assessment Requires Investigation"
+                    name="compliance_result_investigation"
+                    domain="[('compliance_result', '=', 'investigation'), ('compliance_status', '=', False)]"
+                />
+                <separator />
+            </filter>
+        </field>
+    </record>
+</odoo>

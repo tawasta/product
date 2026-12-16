@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_compliance_requirement_view_tree" model="ir.ui.view">
+        <field name="name">product.compliance.requirement.tree</field>
+        <field name="model">product.compliance.requirement</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="sequence" widget="handle" />
+                <field name="code" />
+                <field name="name" />
+                <field name="group_id" optional="show" />
+                <field name="categ_ids" widget="many2many_tags" optional="show" />
+            </tree>
+        </field>
+    </record>
+
+    <record id="product_compliance_requirement_view_form" model="ir.ui.view">
+        <field name="name">product.compliance.requirement.form</field>
+        <field name="model">product.compliance.requirement</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget
+                        name="web_ribbon"
+                        title="Archived"
+                        bg_color="text-bg-danger"
+                        invisible="active"
+                    />
+                    <div class="oe_title">
+                        <label for="name" />
+                        <h1>
+                            <field name="name" placeholder="e.g. Electrical safety" />
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="code" placeholder="e.g. 3.1.7" />
+                            <field
+                                name="group_id"
+                                placeholder="e.g. Hazardous substances"
+                            />
+                        </group>
+                        <group>
+                            <field name="categ_ids" widget="many2many_tags" />
+                            <field name="active" invisible="1" />
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Guidance" name="guidance">
+                            <group>
+                                <field name="purpose" />
+                                <field name="verification_method" />
+                                <field name="nonconformity_action" />
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Opened from an assessment line: only what the assessor needs. -->
+    <record id="product_compliance_requirement_view_form_guidance" model="ir.ui.view">
+        <field name="name">product.compliance.requirement.form.guidance</field>
+        <field name="model">product.compliance.requirement</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0" delete="0">
+                <p
+                    class="text-muted"
+                    invisible="purpose or verification_method or nonconformity_action"
+                >No guidance has been recorded for this requirement.</p>
+                <group>
+                    <field name="group_id" invisible="not group_id" />
+                    <field name="purpose" readonly="1" invisible="not purpose" />
+                    <field
+                        name="verification_method"
+                        readonly="1"
+                        invisible="not verification_method"
+                    />
+                    <field
+                        name="nonconformity_action"
+                        readonly="1"
+                        invisible="not nonconformity_action"
+                    />
+                </group>
+                <footer>
+                    <button string="Close" special="cancel" class="btn-primary" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="product_compliance_requirement_view_search" model="ir.ui.view">
+        <field name="name">product.compliance.requirement.search</field>
+        <field name="model">product.compliance.requirement</field>
+        <field name="arch" type="xml">
+            <search>
+                <field
+                    name="name"
+                    filter_domain="['|', ('code', 'ilike', self), ('name', 'ilike', self)]"
+                />
+                <field name="group_id" />
+                <field name="categ_ids" />
+                <separator />
+                <filter
+                    string="Archived"
+                    name="inactive"
+                    domain="[('active', '=', False)]"
+                />
+                <group expand="0" string="Group By">
+                    <filter
+                        string="Requirement Group"
+                        name="group_group"
+                        context="{'group_by': 'group_id'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="product_compliance_requirement_action" model="ir.actions.act_window">
+        <field name="name">Compliance Requirements</field>
+        <field name="res_model">product.compliance.requirement</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p
+                class="o_view_nocontent_smiling_face"
+            >Create the first compliance requirement</p>
+            <p
+            >Define a requirement once, for example section 3.1.7 of a standard, and add it to the product categories in which it is mandatory.</p>
+        </field>
+    </record>
+</odoo>
