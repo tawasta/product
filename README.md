@@ -45,6 +45,7 @@ addon | version | maintainers | summary
 [product_materials_ppwr](product_materials_ppwr/) | 17.0.1.0.0 |  | Component layer and PPWR category of product material compositions
 [product_materials_relative_weight](product_materials_relative_weight/) | 17.0.1.0.1 |  | Adds computed fields of relative weights of product materials
 [product_materials_upper_category](product_materials_upper_category/) | 17.0.1.0.0 |  | Upper Category for product materials
+[product_materials_version](product_materials_version/) | 17.0.1.0.0 |  | Version number and validity date of product material compositions
 [product_name_disable_translate](product_name_disable_translate/) | 17.0.1.0.0 |  | Removes the option to translate product names
 [product_number_of_users](product_number_of_users/) | 17.0.1.0.0 |  | Adds new fields for defining Number of Users to products
 [product_on_hand_qty_color](product_on_hand_qty_color/) | 17.0.1.0.0 |  | Show color if stock belongs to several locations

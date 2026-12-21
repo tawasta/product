@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="product_product_view_form" model="ir.ui.view">
+        <field name="name">product.product.form.product.materials.version</field>
+        <field name="model">product.product</field>
+        <field
+            name="inherit_id"
+            ref="product_materials_compliant.product_normal_form_view"
+        />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//field[@name='product_material_composition_ids']/form//group[@name='compliancy_info']"
+                position="inside"
+            >
+                <field name="version" />
+                <field name="version_date" required="version != '001'" />
+            </xpath>
+            <xpath
+                expr="//field[@name='product_packaging_material_composition_ids']/form//group[@name='compliancy_info']"
+                position="inside"
+            >
+                <field name="version" />
+                <field name="version_date" required="version != '001'" />
+            </xpath>
+        </field>
+    </record>
+</odoo>
