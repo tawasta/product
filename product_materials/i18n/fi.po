@@ -18,6 +18,26 @@ msgstr ""
 "X-Generator: Poedit 3.5\n"
 
 #. module: product_materials
+#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__name
+msgid "1. Part Name"
+msgstr "1. Osan nimi (Part name)"
+
+#. module: product_materials
+#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__product_material_class_id
+msgid "4. Material Group"
+msgstr "4. Materiaaliryhmä"
+
+#. module: product_materials
+#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__product_material_waste_component_id
+msgid "6. Factory Waste Component"
+msgstr "6. Tehtaan jätejae"
+
+#. module: product_materials
+#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__product_material_waste_endpoint_id
+msgid "7. Recycling / Waste Classification"
+msgstr "7. Kierrätys- / Jäteluokitus"
+
+#. module: product_materials
 #: model_terms:ir.ui.view,arch_db:product_materials.report_delivery_document
 #: model_terms:ir.ui.view,arch_db:product_materials.report_invoice_document
 #: model_terms:ir.ui.view,arch_db:product_materials.stock_report_delivery_aggregated_move_lines
@@ -84,21 +104,21 @@ msgstr ""
 #. module: product_materials
 #: model_terms:ir.ui.view,arch_db:product_materials.res_config_settings_view_material_form
 msgid ""
-"Check box to show 'Material Sublevel', 'Material Class' and 'Product or Part Name' fields when adding Product\n"
+"Check box to show 'Material Sublevel', '4. Material Group' and '1. Part Name' fields when adding Product\n"
 "                                    Material Compositions and Product Packaging Material Compositions, to classify the material in more detail."
 msgstr ""
-"Rastita näyttääksesi 'Materiaalin alataso', 'Materiaaliluokka' ja 'Tuotteen tai seoksen osa (nimi)' -kentät tuotteiden materiaali- sekä "
+"Rastita näyttääksesi 'Materiaalin alataso', '4. Materiaaliryhmä' ja '1. Osan nimi (Part name)' -kentät tuotteiden materiaali- sekä "
 "pakkausmateriaalikoostumuksia lisätessä. Tämän avulla voit luokitella materiaaleja tarkemmin."
 
 #. module: product_materials
 #: model_terms:ir.ui.view,arch_db:product_materials.res_config_settings_view_material_form
 msgid ""
-"Check box to show 'Net Weight' and 'Unit of Measure' fields when adding Product\n"
+"Check box to show 'Weight' and 'Weight UoM' fields when adding Product\n"
 "                                    Material Compositions and Product Packaging Material Compositions.\n"
 "                                    on product page. This enables you to how much each of the individual Materials\n"
 "                                    weigh."
 msgstr ""
-"Rastita näyttääksesi 'Nettopaino' ja 'Mittayksikkö' -kentät tuotteiden materiaali- sekä pakkausmateriaalikoostumuksia lisätessä. Tämän avulla "
+"Rastita näyttääksesi 'Paino' ja 'Painon mittayksikkö' -kentät tuotteiden materiaali- sekä pakkausmateriaalikoostumuksia lisätessä. Tämän avulla "
 "voit seurata, paljonko kukin materiaali osaltaan painaa."
 
 #. module: product_materials
@@ -128,7 +148,7 @@ msgid ""
 "                                    on product page. This enables you to define what percentage of the\n"
 "                                    material originates from recycled materials."
 msgstr ""
-"Rastita näyttääksesi 'Kierrätysmateriaali-%' -kenttä tuotteiden materiaali- sekä pakkausmateriaalikoostumuksia lisätessä. Tämän avulla voit "
+"Rastita näyttääksesi 'Kierrätysmateriaalin %' -kenttä tuotteiden materiaali- sekä pakkausmateriaalikoostumuksia lisätessä. Tämän avulla voit "
 "seurata, paljonko materiaalista on kierrätysperäistä."
 
 #. module: product_materials
@@ -144,12 +164,12 @@ msgstr ""
 #. module: product_materials
 #: model_terms:ir.ui.view,arch_db:product_materials.res_config_settings_view_material_form
 msgid ""
-"Check box to show 'Waste Component' and 'Waste Endpoint' fields when adding Product\n"
+"Check box to show '6. Factory Waste Component' and '7. Recycling / Waste Classification' fields when adding Product\n"
 "                                    Material Compositions and Product Packaging Material Compositions.\n"
 "                                    on product page. This enables you to define what kind of waste results from the material\n"
 "                                    and where does the waste end up in."
 msgstr ""
-"Rastita näyttääksesi 'Jätejae' ja 'Jätejakeen kohtalo' -kentät tuotteiden materiaali- sekä pakkausmateriaalikoostumuksia lisätessä. Tämän "
+"Rastita näyttääksesi '6. Tehtaan jätejae' ja '7. Kierrätys- / Jäteluokitus' -kentät tuotteiden materiaali- sekä pakkausmateriaalikoostumuksia lisätessä. Tämän "
 "avulla voit hallita, minkälaista jätettä materiaalista syntyy ja mihin jäte päätyy."
 
 #. module: product_materials
@@ -316,11 +336,6 @@ msgid "Material Basic Information"
 msgstr "Materiaalin perustiedot"
 
 #. module: product_materials
-#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__product_material_class_id
-msgid "Material Class"
-msgstr "Materiaaliluokka"
-
-#. module: product_materials
 #: model:ir.model.fields,field_description:product_materials.field_product_material_class__description
 msgid "Material Class Info"
 msgstr "Materiaaliluokan tiedot"
@@ -381,16 +396,6 @@ msgstr "Materiaalit"
 #: model:ir.model.fields,field_description:product_materials.field_product_material_waste_endpoint__name
 msgid "Name"
 msgstr "Nimi"
-
-#. module: product_materials
-#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__net_weight_uom_id
-msgid "Net Weight UoM"
-msgstr "Osapainon mittayksikkö"
-
-#. module: product_materials
-#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__net_weight
-msgid "Net weight"
-msgstr "Osapaino"
 
 #. module: product_materials
 #: model:ir.model.fields,field_description:product_materials.field_product_material_composition__description
@@ -564,14 +569,9 @@ msgid "Product Variant"
 msgstr "Tuotevariaatio"
 
 #. module: product_materials
-#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__name
-msgid "Product or Part Name"
-msgstr "Tuotteen tai seoksen osa (nimi)"
-
-#. module: product_materials
 #: model:ir.model.fields,field_description:product_materials.field_product_material_composition__recycled_percentage
 msgid "Recycled Material %"
-msgstr "Kierrätysmateriaali-%"
+msgstr "Kierrätysmateriaalin %"
 
 #. module: product_materials
 #: model_terms:ir.ui.view,arch_db:product_materials.product_normal_form_view
@@ -641,7 +641,6 @@ msgstr ""
 
 #. module: product_materials
 #: model:ir.model.fields,field_description:product_materials.field_product_material__product_material_waste_component_id
-#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__product_material_waste_component_id
 msgid "Waste Component"
 msgstr "Jätejae"
 
@@ -651,7 +650,6 @@ msgid "Waste Component info"
 msgstr "Jätejakeen tiedot"
 
 #. module: product_materials
-#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__product_material_waste_endpoint_id
 #: model:ir.model.fields,field_description:product_materials.field_product_material_waste_component__product_material_waste_endpoint_id
 msgid "Waste Endpoint"
 msgstr "Jätejakeen kohtalo"
@@ -661,6 +659,16 @@ msgstr "Jätejakeen kohtalo"
 #: model_terms:ir.ui.view,arch_db:product_materials.view_product_material_waste_endpoint_form
 msgid "Waste Endpoint Info"
 msgstr "Jätejakeen kohtalon tiedot"
+
+#. module: product_materials
+#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__net_weight
+msgid "Weight"
+msgstr "Paino"
+
+#. module: product_materials
+#: model:ir.model.fields,field_description:product_materials.field_product_material_composition__net_weight_uom_id
+msgid "Weight UoM"
+msgstr "Painon mittayksikkö"
 
 #. module: product_materials
 #: model:ir.model.fields,help:product_materials.field_product_material_composition__recycled_percentage

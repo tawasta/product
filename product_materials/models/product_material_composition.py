@@ -32,12 +32,12 @@ class ProductMaterialComposition(models.Model):
     )
 
     product_material_class_id = fields.Many2one(
-        comodel_name="product.material.class", string="Material Class"
+        comodel_name="product.material.class", string="4. Material Group"
     )
 
     # This is an additional info field that becomes available if
     # the 3-level material classification is turned on
-    name = fields.Char(string="Product or Part Name")
+    name = fields.Char(string="1. Part Name")
 
     product_material_id = fields.Many2one(
         comodel_name="product.material",
@@ -58,11 +58,11 @@ class ProductMaterialComposition(models.Model):
         related="product_material_id.renewable_weight_percentage"
     )
 
-    net_weight = fields.Float(string="Net weight", tracking=True)
+    net_weight = fields.Float(string="Weight", tracking=True)
 
     net_weight_uom_id = fields.Many2one(
         comodel_name="uom.uom",
-        string="Net Weight UoM",
+        string="Weight UoM",
         domain=lambda self: [
             ("category_id", "=", self.env.ref("uom.product_uom_categ_kgm").id)
         ],
@@ -83,13 +83,13 @@ class ProductMaterialComposition(models.Model):
 
     product_material_waste_component_id = fields.Many2one(
         comodel_name="product.material.waste.component",
-        string="Waste Component",
+        string="6. Factory Waste Component",
         tracking=True,
     )
 
     product_material_waste_endpoint_id = fields.Many2one(
         comodel_name="product.material.waste.endpoint",
-        string="Waste Endpoint",
+        string="7. Recycling / Waste Classification",
         tracking=True,
     )
 
