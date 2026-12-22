@@ -15,7 +15,8 @@ Configuration
 Usage
 =====
 See the computed related material weights of products on their
-material form views.
+material form views. The relative net weight is shown in the field
+Share of Product Net Weight (%).
 
 Known issues / Roadmap
 ======================
@@ -27,6 +28,7 @@ Contributors
 ------------
 
 * Timo Kekäläinen <timo.kekalainen@futural.fi>
+* Valtteri Lattu <valtteri.lattu@futural.fi>
 
 Maintainer
 ----------

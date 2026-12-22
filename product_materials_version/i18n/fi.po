@@ -1,0 +1,74 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* product_materials_version
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 12:00+0000\n"
+"PO-Revision-Date: 2026-12-21 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: product_materials_version
+#. odoo-python
+#: code:addons/product_materials_version/models/product_material_composition.py:0
+#, python-format
+msgid ""
+"Enter the date from which version %(version)s is valid."
+msgstr ""
+"Anna päivämäärä, josta alkaen versio %(version)s on voimassa."
+
+#. module: product_materials_version
+#. odoo-python
+#: code:addons/product_materials_version/models/product_material_composition.py:0
+#, python-format
+msgid "Enter the version as a three-digit number between 001 and 999."
+msgstr "Anna versio kolminumeroisena lukuna väliltä 001–999."
+
+#. module: product_materials_version
+#: model:ir.model,name:product_materials_version.model_product_material_composition
+msgid "Product Material Composition"
+msgstr "Tuotteen materiaalikoostumus"
+
+#. module: product_materials_version
+#: model:ir.model.fields,help:product_materials_version.field_product_material_composition__version
+msgid ""
+"Running number 001-999, maintained manually. Increase it by one only when the "
+"part changes so that the previous and the new version must be told apart: the "
+"material or its grade, the structure, layers, dimensions or weight, a property "
+"that affects the recycling, waste or PPWR classification, or the compliance, "
+"e.g. new evidence. Describe in the notes what changed and from which date the "
+"new version is in use."
+msgstr ""
+"Juokseva numero 001–999, jota ylläpidetään käsin. Kasvata numeroa yhdellä vain, "
+"kun osa muuttuu siten, että aiempi ja uusi versio on voitava erottaa toisistaan: "
+"materiaali tai materiaalilaatu, rakenne, kerrokset, mitat tai paino, kierrätys-, "
+"jäte- tai PPWR-luokitukseen vaikuttava ominaisuus tai vaatimustenmukaisuus, "
+"esim. uusi todiste. Kirjaa muistiinpanoihin, mikä muuttui ja mistä päivästä "
+"alkaen uusi versio on käytössä."
+
+#. module: product_materials_version
+#: model:ir.model.fields,help:product_materials_version.field_product_material_composition__version_date
+msgid ""
+"The date from which the version is in use. The date can be in the future. "
+"Mandatory from version 002 onwards."
+msgstr ""
+"Päivämäärä, josta alkaen versio on käytössä. Päivämäärä voi olla "
+"tulevaisuudessa. Pakollinen versiosta 002 alkaen."
+
+#. module: product_materials_version
+#: model:ir.model.fields,field_description:product_materials_version.field_product_material_composition__version
+#: model_terms:ir.ui.view,arch_db:product_materials_version.product_material_composition_view_form
+msgid "Version"
+msgstr "Versio"
+
+#. module: product_materials_version
+#: model:ir.model.fields,field_description:product_materials_version.field_product_material_composition__version_date
+msgid "Version Valid From"
+msgstr "Versio voimassa alkaen"

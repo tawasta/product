@@ -18,6 +18,11 @@ msgstr ""
 "X-Generator: Poedit 3.5\n"
 
 #. module: product_materials_upper_category
+#: model:ir.model.fields,field_description:product_materials_upper_category.field_product_material_composition__product_material_upper_category_id
+msgid "5. LCA Upper Category"
+msgstr "5. LCA yläkategoria"
+
+#. module: product_materials_upper_category
 #: model:ir.model.fields,field_description:product_materials_upper_category.field_product_material_upper_category__name
 msgid "Category name"
 msgstr "Kategorian nimi"
@@ -51,6 +56,11 @@ msgstr "Ryhmittele"
 #: model:ir.model.fields,field_description:product_materials_upper_category.field_product_material_upper_category__id
 msgid "ID"
 msgstr "Tunniste (ID)"
+
+#. module: product_materials_upper_category
+#: model_terms:ir.ui.view,arch_db:product_materials_upper_category.view_product_material_composition_search
+msgid "LCA Upper Category"
+msgstr "LCA yläkategoria"
 
 #. module: product_materials_upper_category
 #: model:ir.model.fields,field_description:product_materials_upper_category.field_product_material_upper_category__write_uid
@@ -88,9 +98,3 @@ msgstr "Tuotteen materiaalikoostumukset"
 #: model_terms:ir.ui.view,arch_db:product_materials_upper_category.view_product_material_upper_category_tree
 msgid "Product Material upper category"
 msgstr "Materiaalin yläkategoria"
-
-#. module: product_materials_upper_category
-#: model:ir.model.fields,field_description:product_materials_upper_category.field_product_material_composition__product_material_upper_category_id
-#: model_terms:ir.ui.view,arch_db:product_materials_upper_category.view_product_material_composition_search
-msgid "Upper category"
-msgstr "Yläkategoria"

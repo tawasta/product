@@ -48,6 +48,7 @@ Usage
 * When entering a Sale Order (and the "Show materials on reports" feature is enabled), select on the Sale Order page if the SO's related prints should contain the product material information.
   This will affect the Invoice print and the Delivery Slip print
 * You can also view Product Material Compositions in a list view via Inventory -> Settings -> Product Material Compositions, which can be useful when importing material data for multiple products
+* Product Material Composition fields are labelled 1. Part Name, 4. Material Group, Weight, Weight UoM, Recycled Material %, 6. Factory Waste Component and 7. Recycling / Waste Classification
 
 Known issues / Roadmap
 ======================

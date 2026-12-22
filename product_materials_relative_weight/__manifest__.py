@@ -21,7 +21,7 @@
 {
     "name": "Relative weights of Product materials",
     "summary": "Adds computed fields of relative weights of product materials",
-    "version": "17.0.1.0.1",
+    "version": "17.0.1.0.2",
     "category": "Product",
     "website": "https://github.com/tawasta/product",
     "author": "Futural",
