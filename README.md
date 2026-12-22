@@ -24,6 +24,7 @@ addon | version | maintainers | summary
 [product_class_and_subclass](product_class_and_subclass/) | 17.0.1.1.1 |  | Enable to set a class, subclass and secondary subclass to a product
 [product_code_version_control](product_code_version_control/) | 17.0.1.0.1 |  | Define and search version codes of products
 [product_competitor_alternative](product_competitor_alternative/) | 17.0.1.0.0 |  | New field for info about competitor's alternative product
+[product_compliance_assessment](product_compliance_assessment/) | 17.0.1.1.0 |  | Mandatory compliance requirements per product category, assessed per product variant
 [product_compliant](product_compliant/) | 17.0.1.1.0 |  | Add fields for product compliance (REACH, RoHS, Work Safety etc)
 [product_default_type_product](product_default_type_product/) | 17.0.1.0.0 |  | Product default type: product
 [product_designer_commission](product_designer_commission/) | 17.0.1.0.0 |  | Adds designer and commission fields to products and partners.
@@ -38,11 +39,13 @@ addon | version | maintainers | summary
 [product_last_year_sales_in_tree](product_last_year_sales_in_tree/) | 17.0.1.0.0 |  | Sales of last year in product list view
 [product_manufacturer_search](product_manufacturer_search/) | 17.0.1.0.2 |  | Search products with manufacturer fields
 [product_mass_update_taxes](product_mass_update_taxes/) | 17.0.1.0.0 |  | Modify taxes for multiple products at once
-[product_materials](product_materials/) | 17.0.1.1.3 |  | Product Materials info for products and their packaging
+[product_materials](product_materials/) | 17.0.1.1.4 |  | Product Materials info for products and their packaging
 [product_materials_block_and_allow_edit](product_materials_block_and_allow_edit/) | 17.0.1.1.1 |  | Disable editing materials by default and allow it to some users
 [product_materials_compliant](product_materials_compliant/) | 17.0.1.0.0 |  | Add fields for product material compliance (Conflict Area Minerals, SCIP, etc.)
-[product_materials_relative_weight](product_materials_relative_weight/) | 17.0.1.0.1 |  | Adds computed fields of relative weights of product materials
-[product_materials_upper_category](product_materials_upper_category/) | 17.0.1.0.0 |  | Upper Category for product materials
+[product_materials_ppwr](product_materials_ppwr/) | 17.0.1.0.0 |  | Component layer and PPWR category of product material compositions
+[product_materials_relative_weight](product_materials_relative_weight/) | 17.0.1.0.2 |  | Adds computed fields of relative weights of product materials
+[product_materials_upper_category](product_materials_upper_category/) | 17.0.1.0.1 |  | Upper Category for product materials
+[product_materials_version](product_materials_version/) | 17.0.1.0.0 |  | Version number and validity date of product material compositions
 [product_name_disable_translate](product_name_disable_translate/) | 17.0.1.0.0 |  | Removes the option to translate product names
 [product_number_of_users](product_number_of_users/) | 17.0.1.0.0 |  | Adds new fields for defining Number of Users to products
 [product_on_hand_qty_color](product_on_hand_qty_color/) | 17.0.1.0.0 |  | Show color if stock belongs to several locations
@@ -57,6 +60,7 @@ addon | version | maintainers | summary
 [product_profile_dimension_info_text](product_profile_dimension_info_text/) | 17.0.1.2.0 |  | Adds profile info fields to products
 [product_profile_dimension_result](product_profile_dimension_result/) | 17.0.1.0.0 |  | Adds formula text based on the profile of a product
 [product_putaway_count](product_putaway_count/) | 17.0.1.0.0 |  | Show Putaway rules count on products
+[product_recyclability](product_recyclability/) | 17.0.1.0.0 |  | Recyclability percentage and recyclability class of a product
 [product_select_seller_ignore_quantity](product_select_seller_ignore_quantity/) | 17.0.1.0.0 |  | Ignore minimium quantity when choosing a vendor from a product
 [product_sequence_batch_creator](product_sequence_batch_creator/) | 17.0.1.0.0 |  | Create a batch of placeholder products
 [product_show_only_in_suggested_accessories](product_show_only_in_suggested_accessories/) | 17.0.1.0.1 |  | Product Show only in Suggested accessories

@@ -37,11 +37,11 @@ msgid "Invalid domain right operand %s"
 msgstr ""
 
 #. module: product_materials_relative_weight
-#: model:ir.model.fields,field_description:product_materials_relative_weight.field_product_material_composition__relative_net_weight_percentage
-msgid "Net Weight-%"
-msgstr "Nettopaino-%"
-
-#. module: product_materials_relative_weight
 #: model:ir.model,name:product_materials_relative_weight.model_product_material_composition
 msgid "Product Material Composition"
 msgstr "Tuotteen materiaalikoostumus"
+
+#. module: product_materials_relative_weight
+#: model:ir.model.fields,field_description:product_materials_relative_weight.field_product_material_composition__relative_net_weight_percentage
+msgid "Share of Product Net Weight (%)"
+msgstr "Osuus tuotteen nettopainosta (%)"

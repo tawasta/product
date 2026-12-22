@@ -65,7 +65,7 @@
                                 for="group_product_product_manage_material_hierarchy"
                             />
                                 <div class="text-muted">
-                                    Check box to show 'Material Sublevel', 'Material Class' and 'Product or Part Name' fields when adding Product
+                                    Check box to show 'Material Sublevel', '4. Material Group' and '1. Part Name' fields when adding Product
                                     Material Compositions and Product Packaging Material Compositions, to classify the material in more detail.
                                 </div>
                             </div>
@@ -82,7 +82,7 @@
                                 for="group_product_product_manage_materials_weights"
                             />
                                 <div class="text-muted">
-                                    Check box to show 'Net Weight' and 'Unit of Measure' fields when adding Product
+                                    Check box to show 'Weight' and 'Weight UoM' fields when adding Product
                                     Material Compositions and Product Packaging Material Compositions.
                                     on product page. This enables you to how much each of the individual Materials
                                     weigh.
@@ -139,7 +139,7 @@
                                 for="group_product_product_manage_materials_waste"
                             />
                                 <div class="text-muted">
-                                    Check box to show 'Waste Component' and 'Waste Endpoint' fields when adding Product
+                                    Check box to show '6. Factory Waste Component' and '7. Recycling / Waste Classification' fields when adding Product
                                     Material Compositions and Product Packaging Material Compositions.
                                     on product page. This enables you to define what kind of waste results from the material
                                     and where does the waste end up in.

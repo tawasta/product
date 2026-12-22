@@ -21,7 +21,7 @@
 {
     "name": "Upper Category for product materials",
     "summary": "Upper Category for product materials",
-    "version": "17.0.1.0.0",
+    "version": "17.0.1.0.1",
     "category": "Product",
     "website": "https://github.com/tawasta/product",
     "author": "Futural",

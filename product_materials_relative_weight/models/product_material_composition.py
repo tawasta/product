@@ -20,7 +20,7 @@ class ProductMaterialComposition(models.Model):
     _inherit = "product.material.composition"
 
     relative_net_weight_percentage = fields.Float(
-        string="Net Weight-%",
+        string="Share of Product Net Weight (%)",
         compute=lambda self: self._compute_relative_net_weight(),
         search="_search_relative_net_weight_percentage",
     )

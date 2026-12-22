@@ -14,7 +14,8 @@ Configuration
 
 Usage
 =====
-\-
+* Select the upper category of a Product Material Composition in the field 5. LCA Upper Category
+* Group Product Material Compositions by LCA Upper Category in the list view
 
 Known issues / Roadmap
 ======================
@@ -27,6 +28,7 @@ Contributors
 ------------
 
 * Timo Kekäläinen <timo.kekalainen@futural.fi>
+* Valtteri Lattu <valtteri.lattu@futural.fi>
 
 Maintainer
 ----------

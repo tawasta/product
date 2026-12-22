@@ -42,7 +42,7 @@
 
             <group expand="0" string="Group By">
                 <filter
-                    string="Upper category"
+                    string="LCA Upper Category"
                     name="upper_category_id"
                     domain="[]"
                     context="{'group_by': 'product_material_upper_category_id'}"
