@@ -39,7 +39,7 @@ addon | version | maintainers | summary
 [product_last_year_sales_in_tree](product_last_year_sales_in_tree/) | 17.0.1.0.0 |  | Sales of last year in product list view
 [product_manufacturer_search](product_manufacturer_search/) | 17.0.1.0.2 |  | Search products with manufacturer fields
 [product_mass_update_taxes](product_mass_update_taxes/) | 17.0.1.0.0 |  | Modify taxes for multiple products at once
-[product_materials](product_materials/) | 17.0.1.1.3 |  | Product Materials info for products and their packaging
+[product_materials](product_materials/) | 17.0.1.1.4 |  | Product Materials info for products and their packaging
 [product_materials_block_and_allow_edit](product_materials_block_and_allow_edit/) | 17.0.1.1.1 |  | Disable editing materials by default and allow it to some users
 [product_materials_compliant](product_materials_compliant/) | 17.0.1.0.0 |  | Add fields for product material compliance (Conflict Area Minerals, SCIP, etc.)
 [product_materials_ppwr](product_materials_ppwr/) | 17.0.1.0.0 |  | Component layer and PPWR category of product material compositions
