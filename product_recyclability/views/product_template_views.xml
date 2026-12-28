@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_template_view_form" model="ir.ui.view">
+        <field name="name">product.template.form.recyclability</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view" />
+        <field name="arch" type="xml">
+            <!-- Entered per variant, as the weight: on the product form only for one variant. -->
+            <field name="uom_po_id" position="after">
+                <field
+                    name="recyclability_percentage"
+                    widget="recyclability_percentage"
+                    invisible="type == 'service' or (product_variant_count &gt; 1 and not is_product_variant)"
+                />
+                <field
+                    name="recyclability_class"
+                    invisible="type == 'service' or (product_variant_count &gt; 1 and not is_product_variant)"
+                />
+            </field>
+        </field>
+    </record>
+
+    <!-- The Variants button of a product with several variants opens this form. -->
+    <record id="product_product_view_form_easy" model="ir.ui.view">
+        <field name="name">product.product.form.easy.recyclability</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_variant_easy_edit_view" />
+        <field name="arch" type="xml">
+            <group name="weight" position="inside">
+                <field
+                    name="recyclability_percentage"
+                    widget="recyclability_percentage"
+                />
+                <field name="recyclability_class" />
+            </group>
+        </field>
+    </record>
+</odoo>

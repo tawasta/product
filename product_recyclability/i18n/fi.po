@@ -1,0 +1,55 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* product_recyclability
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-16 00:00+0000\n"
+"PO-Revision-Date: 2026-12-16 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: product_recyclability
+#: model:ir.model.fields,field_description:product_recyclability.field_product_product__recyclability_percentage
+#: model:ir.model.fields,field_description:product_recyclability.field_product_template__recyclability_percentage
+msgid "Recyclability %"
+msgstr "Kierrätettävyys-%"
+
+#. module: product_recyclability
+#: model:ir.model.fields,help:product_recyclability.field_product_product__recyclability_percentage
+#: model:ir.model.fields,help:product_recyclability.field_product_template__recyclability_percentage
+msgid ""
+"The recyclability of the product in percent, from 0 to 100. Empty when not "
+"entered."
+msgstr ""
+"Tuotteen kierrätettävyys prosentteina, 0–100. Tyhjä, jos arvoa ei ole "
+"syötetty."
+
+#. module: product_recyclability
+#: model:ir.model.fields,field_description:product_recyclability.field_product_product__recyclability_class
+#: model:ir.model.fields,field_description:product_recyclability.field_product_template__recyclability_class
+msgid "Recyclability Class"
+msgstr "Kierrätettävyysluokka"
+
+#. module: product_recyclability
+#: model:ir.model.fields,help:product_recyclability.field_product_product__recyclability_class
+#: model:ir.model.fields,help:product_recyclability.field_product_template__recyclability_class
+msgid ""
+"Recyclability class from the recyclability percentage: A at least 95 %, B at "
+"least 80 % and C at least 70 %. Mandatory from 2030."
+msgstr ""
+"Kierrätettävyysluokka kierrätettävyysprosentin perusteella: A vähintään 95 %, "
+"B vähintään 80 % ja C vähintään 70 %. Pakollinen vuodesta 2030."
+
+#. module: product_recyclability
+#. odoo-python
+#: code:addons/product_recyclability/models/product_product.py:0
+#, python-format
+msgid "The recyclability percentage must be between 0 and 100."
+msgstr "Kierrätettävyysprosentin on oltava välillä 0–100."

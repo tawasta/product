@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="product_normal_form_view" model="ir.ui.view">
+        <field name="name">product.product.form.product.materials.ppwr</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product_materials.product_normal_form_view" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//field[@name='product_material_composition_ids']/tree/field[@name='product_material_id']"
+                position="after"
+            >
+                <field name="component_layer" optional="show" />
+                <field
+                    name="ppwr_category_id"
+                    optional="show"
+                    options="{'no_create': True}"
+                />
+            </xpath>
+            <xpath
+                expr="//field[@name='product_material_composition_ids']/form//field[@name='product_material_id']"
+                position="after"
+            >
+                <field name="component_layer" />
+                <field
+                    name="ppwr_category_id"
+                    required="type == 'product_packaging'"
+                    options="{'no_create': True}"
+                />
+            </xpath>
+            <xpath
+                expr="//field[@name='product_packaging_material_composition_ids']/tree/field[@name='product_material_id']"
+                position="after"
+            >
+                <field name="component_layer" optional="show" />
+                <field
+                    name="ppwr_category_id"
+                    optional="show"
+                    options="{'no_create': True}"
+                />
+            </xpath>
+            <xpath
+                expr="//field[@name='product_packaging_material_composition_ids']/form//field[@name='product_material_id']"
+                position="after"
+            >
+                <field name="component_layer" />
+                <field
+                    name="ppwr_category_id"
+                    required="type == 'product_packaging'"
+                    options="{'no_create': True}"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>

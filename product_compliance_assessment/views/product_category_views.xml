@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_category_view_form" model="ir.ui.view">
+        <field name="name">product.category.form.compliance</field>
+        <field name="model">product.category</field>
+        <field name="inherit_id" ref="product.product_category_form_view" />
+        <field name="arch" type="xml">
+            <sheet position="inside">
+                <separator string="Mandatory Compliance Requirements" />
+                <field name="compliance_requirement_ids" options="{'create': False}">
+                    <tree>
+                        <field name="code" />
+                        <field name="name" />
+                        <field name="group_id" optional="show" />
+                    </tree>
+                </field>
+            </sheet>
+        </field>
+    </record>
+</odoo>
