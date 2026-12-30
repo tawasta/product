@@ -19,9 +19,9 @@
 ##############################################################################
 
 {
-    "name": "Upper Category for product materials",
-    "summary": "Upper Category for product materials",
-    "version": "17.0.1.0.1",
+    "name": "LCA Category for product materials",
+    "summary": "LCA Category for product materials",
+    "version": "17.0.1.0.2",
     "category": "Product",
     "website": "https://github.com/tawasta/product",
     "author": "Futural",
