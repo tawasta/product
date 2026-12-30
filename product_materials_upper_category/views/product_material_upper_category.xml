@@ -16,7 +16,7 @@
         <field name="model">product.material.upper.category</field>
         <field name="priority">10</field>
         <field name="arch" type="xml">
-            <form string="Product Material Upper Category">
+            <form string="Product Material LCA Category">
                 <sheet>
                     <div class="oe_title">
                         <label class="oe_edit_only" for="name" />
@@ -40,7 +40,7 @@
     </record>
 
     <record id="product_material_category_action" model="ir.actions.act_window">
-        <field name="name">Product Material Upper Categories</field>
+        <field name="name">LCA Categories</field>
         <field name="res_model">product.material.upper.category</field>
         <field name="view_mode">form,tree</field>
         <field name="view_id" ref="view_product_material_upper_category_tree" />
