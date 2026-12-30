@@ -2,11 +2,11 @@
    :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
    :alt: License: AGPL-3
 
-====================================
-Upper Category for product materials
-====================================
+==================================
+LCA Category for product materials
+==================================
 
-* Upper Category for product materials
+* LCA Category for product materials
 
 Configuration
 =============
@@ -14,7 +14,7 @@ Configuration
 
 Usage
 =====
-\-
+Define LCA categories for LCA BoM report
 
 Known issues / Roadmap
 ======================

@@ -3,7 +3,7 @@ from odoo import fields, models
 
 class ProductMaterialUpperCategory(models.Model):
     _name = "product.material.upper.category"
-    _description = "Product Material Upper Category"
+    _description = "Product Material LCA Category"
 
     name = fields.Char(string="Category name", translate=True)
 
